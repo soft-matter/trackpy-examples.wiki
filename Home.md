@@ -8,7 +8,12 @@ To ensure reproducibility and make sure Binder works, it's important to install 
 
 1. Take a quick look at `environment.yml` and see if anything needs to be updated. Ideally there should be no pinned versions.
 
-1. In the trackpy-examples repo: `conda env create -f environment.yml`
+1. In the trackpy-examples repo: 
+
+    ```
+    conda env create -f environment.yml
+    conda activate trackpy-examples
+    ```
 
 1. If you are anticipating a new release of trackpy, you need to use the development version:
 
