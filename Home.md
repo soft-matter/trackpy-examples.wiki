@@ -15,6 +15,8 @@ To ensure reproducibility and make sure Binder works, it's important to install 
     conda activate trackpy-examples
     ```
 
+1. To use this as a Jupyter kernel: `python -m ipykernel install --user --name trackpy-examples --display-name trackpy-examples`
+
 1. If you are anticipating a new release of trackpy, you need to use the development version:
 
     ```
@@ -22,4 +24,4 @@ To ensure reproducibility and make sure Binder works, it's important to install 
     pip install -e <your local trackpy repo>
     ```
 
-1. To use this as a Jupyter kernel: `python -m ipykernel install --user --name trackpy-examples --display-name trackpy-examples`
+1. If you would like to also run tests in this "clean" environment, run `conda install nose` and (optionally) `pytest`.
