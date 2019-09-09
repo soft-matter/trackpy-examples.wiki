@@ -4,7 +4,7 @@ To ensure reproducibility and make sure Binder works, it's important to install 
 
 1. Pull the trackpy-examples repo and create a new branch.
 
-2. Remove the old examples environment if it exists: `conda env remove trackpy-examples`
+2. Remove the old examples environment if it exists: `conda env remove -n trackpy-examples`
 
 1. Take a quick look at `environment.yml` and see if anything needs to be updated. Ideally there should be no pinned versions.
 
